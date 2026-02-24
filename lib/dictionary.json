@@ -1,0 +1,5548 @@
+{
+    "5": [
+        {
+            "word": "abyss",
+            "hint": "A deep or seemingly bottomless chasm.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "adult",
+            "hint": "A person who is fully grown or developed.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "agent",
+            "hint": "Someone who acts on behalf of another.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "alike",
+            "hint": "Similar to each other.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "amber",
+            "hint": "A honey-colored fossilized tree resin.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "apple",
+            "hint": "A common round fruit that can be red or green.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "audio",
+            "hint": "Related to sound or hearing.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "beach",
+            "hint": "A sandy shore by the ocean.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "beard",
+            "hint": "Hair grown on the jaw and cheeks.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "beast",
+            "hint": "A large or dangerous animal.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "black",
+            "hint": "The darkest color, the opposite of white.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "blade",
+            "hint": "The flat, sharp part of a knife or tool.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "blind",
+            "hint": "Unable to see.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "blink",
+            "hint": "To shut and open the eyes quickly.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "block",
+            "hint": "A solid piece of hard material.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "bloom",
+            "hint": "To produce flowers.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "board",
+            "hint": "A long, thin, flat piece of wood.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "brain",
+            "hint": "The organ inside the head used for thinking.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "brave",
+            "hint": "Ready to face and endure danger.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "bread",
+            "hint": "A food made of flour, water, and yeast.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "break",
+            "hint": "To separate into pieces as a result of a blow.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "brick",
+            "hint": "A rectangular block used in building.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "bright",
+            "hint": "Giving out or reflecting a lot of light.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "brink",
+            "hint": "The extreme edge of land before a steep drop.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "brush",
+            "hint": "An implement with bristles used for cleaning.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "build",
+            "hint": "To construct something by putting parts together.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "burnt",
+            "hint": "Damaged or destroyed by fire.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "cabin",
+            "hint": "A small wooden shelter or house.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "camel",
+            "hint": "A large animal with humps that lives in deserts.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "candy",
+            "hint": "A sweet food made with sugar.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "canoe",
+            "hint": "A narrow boat with pointed ends.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "chain",
+            "hint": "A series of linked metal rings.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "chalk",
+            "hint": "White limestone used for writing on boards.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "charm",
+            "hint": "A quality that attracts or fascinates.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "chart",
+            "hint": "A sheet of information in the form of a graph.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "chest",
+            "hint": "The upper front part of the body.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "chief",
+            "hint": "A leader or ruler of a group.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "child",
+            "hint": "A young human being.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "china",
+            "hint": "Fine white ceramic material.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "choir",
+            "hint": "An organized group of singers.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "chunk",
+            "hint": "A thick, solid piece of something.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "clean",
+            "hint": "Free from dirt, marks, or stains.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "clear",
+            "hint": "Easy to perceive, understand, or interpret.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "climb",
+            "hint": "To go up toward the top of something.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "clock",
+            "hint": "A device used to measure and show time.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "close",
+            "hint": "A short distance away.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "cloth",
+            "hint": "Fabric made by weaving or knitting.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "cloud",
+            "hint": "A visible mass of water vapor in the sky.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "clown",
+            "hint": "A comic entertainer wearing a big nose.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "coast",
+            "hint": "The part of land near the sea.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "count",
+            "hint": "To determine the total number of items.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "court",
+            "hint": "Where legal trials take place.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "crane",
+            "hint": "A tall machine used for moving heavy objects.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "cream",
+            "hint": "The thick white or pale yellow fat in milk.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "cross",
+            "hint": "A mark or object formed by two intersecting lines.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "crowd",
+            "hint": "A large number of people gathered together.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "crown",
+            "hint": "A circular headpiece worn by a monarch.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "crush",
+            "hint": "To deform or pulverize by pressing force.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "dance",
+            "hint": "Move rhythmically to music.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "death",
+            "hint": "The end of the life of an organism.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "depth",
+            "hint": "The distance from the top to the bottom.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "dirty",
+            "hint": "Covered or marked with an unclean substance.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "dream",
+            "hint": "Thoughts or images occurring during sleep.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "drink",
+            "hint": "A liquid that can be swallowed.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "drive",
+            "hint": "To operate and control a motor vehicle.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "drown",
+            "hint": "Die through submersion in water.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "earth",
+            "hint": "The planet on which we live.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "eight",
+            "hint": "The number after seven.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "elbow",
+            "hint": "The joint between the forearm and upper arm.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "empty",
+            "hint": "Containing nothing.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "entry",
+            "hint": "An act of going into a place.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "error",
+            "hint": "A mistake.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "event",
+            "hint": "A thing that happens, especially one of importance.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "exact",
+            "hint": "Not approximated; completely correct.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "extra",
+            "hint": "Added to an existing or usual amount.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "faith",
+            "hint": "Complete trust or confidence in someone.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "fault",
+            "hint": "Responsibility for an accident or misfortune.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "feast",
+            "hint": "A large meal, typically a celebratory one.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "field",
+            "hint": "An area of open land.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "fight",
+            "hint": "Take part in a violent struggle.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "final",
+            "hint": "Coming at the end of a series.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "first",
+            "hint": "Coming before all others in time or order.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "flame",
+            "hint": "The visible part of a fire.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "flash",
+            "hint": "A sudden brief burst of bright light.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "float",
+            "hint": "Rest or move on the surface of a liquid.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "flood",
+            "hint": "An overflow of water onto dry land.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "floor",
+            "hint": "The lower surface of a room.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "flour",
+            "hint": "Powder obtained by grinding grain.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "fluid",
+            "hint": "A substance that has no fixed shape, like liquid.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "focus",
+            "hint": "The center of interest or activity.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "force",
+            "hint": "Strength or energy as an attribute of action.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "frame",
+            "hint": "A rigid structure that surrounds something.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "fresh",
+            "hint": "Recently made or obtained.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "front",
+            "hint": "The side or part of an object that faces forward.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "frost",
+            "hint": "Ice crystals formed on a surface.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "fruit",
+            "hint": "The sweet product of a tree or plant.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "giant",
+            "hint": "An imaginary being of human form but huge size.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "glass",
+            "hint": "A hard, brittle, transparent substance.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "globe",
+            "hint": "A spherical representation of the earth.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "glory",
+            "hint": "High fortune, honor, or fame.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "glove",
+            "hint": "A covering for the hand.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "grace",
+            "hint": "Simple elegance or refinement.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "grape",
+            "hint": "A berry growing in clusters on a vine.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "graph",
+            "hint": "A diagram showing the relation between variable quantities.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "grasp",
+            "hint": "To seize and hold firmly.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "great",
+            "hint": "Of an extent or intensity considerably above average.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "green",
+            "hint": "The color between blue and yellow.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "greet",
+            "hint": "To give a polite word of welcome.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "group",
+            "hint": "A number of people or things located close together.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "guard",
+            "hint": "A person who keeps watch or protects.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "guess",
+            "hint": "To estimate or suppose something without certainty.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "guide",
+            "hint": "A person who shows the way to others.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "habit",
+            "hint": "A settled or regular tendency or practice.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "heart",
+            "hint": "The organ that pumps blood.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "heavy",
+            "hint": "Of great weight.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "horse",
+            "hint": "A large four-legged animal used for riding.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "hotel",
+            "hint": "An establishment providing paid lodging.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "house",
+            "hint": "A building for human habitation.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "human",
+            "hint": "Relating to or characteristic of people.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "ideal",
+            "hint": "Satisfying one's conception of what is perfect.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "image",
+            "hint": "A representation of the external form of a person.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "index",
+            "hint": "An alphabetical list of names or subjects.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "inner",
+            "hint": "Situated inside or further in.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "input",
+            "hint": "What is put in, taken in, or operated on.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "irony",
+            "hint": "A state of affairs that seems deliberately contrary.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "issue",
+            "hint": "An important topic or problem for debate.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "ivory",
+            "hint": "A hard creamy-white substance from tusks.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "joint",
+            "hint": "A point at which parts of a structure are joined.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "judge",
+            "hint": "A public official appointed to decide cases.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "juice",
+            "hint": "The liquid parts of fruits or vegetables.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "knife",
+            "hint": "An instrument for cutting.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "knock",
+            "hint": "A sudden short sound caused by a blow.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "label",
+            "hint": "A small piece of paper attached to an object.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "labor",
+            "hint": "Work, especially hard physical work.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "layer",
+            "hint": "A sheet or thickness of material.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "lemon",
+            "hint": "A pale yellow oval citrus fruit.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "light",
+            "hint": "The natural agent that stimulates sight.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "limit",
+            "hint": "A point or level beyond which something may not extend.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "logic",
+            "hint": "Reasoning conducted according to strict principles.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "lucky",
+            "hint": "Having good fortune.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "lunch",
+            "hint": "A meal eaten in the middle of the day.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "magic",
+            "hint": "The power of apparently influencing events by supernatural forces.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "major",
+            "hint": "Important, serious, or significant.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "mango",
+            "hint": "A fleshy yellowish-red tropical fruit.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "maple",
+            "hint": "A type of tree known for its syrup.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "march",
+            "hint": "To walk in a military manner.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "match",
+            "hint": "A contest in which people or teams compete.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "medal",
+            "hint": "A metal disc awarded as an honor.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "metal",
+            "hint": "A solid material that is typically hard and shiny.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "money",
+            "hint": "Current medium of exchange.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "month",
+            "hint": "Each of the twelve named periods into which a year is divided.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "moral",
+            "hint": "Concerned with the principles of right and wrong.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "mouse",
+            "hint": "A small rodent with a pointed snout.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "mouth",
+            "hint": "The opening through which food is taken.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "music",
+            "hint": "Vocal or instrumental sounds combined to produce beauty.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "night",
+            "hint": "The period of darkness between sunset and sunrise.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "noble",
+            "hint": "Belonging to a hereditary class with high status.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "noise",
+            "hint": "A sound, especially one that is loud or unpleasant.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "north",
+            "hint": "The direction in which a compass needle points.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "novel",
+            "hint": "A fictitious prose narrative of book length.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "nurse",
+            "hint": "A person trained to care for the sick.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "ocean",
+            "hint": "A very large expanse of sea.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "offer",
+            "hint": "Present or proffer something for someone to accept or reject.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "olive",
+            "hint": "A small oval fruit with a hard stone and bitter flesh.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "order",
+            "hint": "The arrangement or disposition of people or things.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "organ",
+            "hint": "A part of an organism that has a specific vital function.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "outer",
+            "hint": "Outside or farther out.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "owner",
+            "hint": "A person who owns something.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "paint",
+            "hint": "A colored substance used for decorating surfaces.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "paper",
+            "hint": "Material used for writing or printing on.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "party",
+            "hint": "A social gathering of invited guests.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "peace",
+            "hint": "Freedom from disturbance; tranquility.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "pearl",
+            "hint": "A hard, lustrous spherical mass formed within a shell.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "phone",
+            "hint": "A device used for voice communication.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "piano",
+            "hint": "A large keyboard musical instrument.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "pilot",
+            "hint": "A person who operates the flying controls of an aircraft.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "pitch",
+            "hint": "The quality of a sound governed by its frequency.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "place",
+            "hint": "A particular position or point in space.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "plain",
+            "hint": "Not decorated or elaborate; simple.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "plane",
+            "hint": "A flat surface or a vehicle that flies.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "plant",
+            "hint": "A living organism like trees and shrubs.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "plate",
+            "hint": "A flat dish from which food is eaten.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "point",
+            "hint": "A sharp end of a tool or weapon.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "pound",
+            "hint": "A unit of weight.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "power",
+            "hint": "The ability or capacity to do something.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "press",
+            "hint": "To apply pressure to something.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "price",
+            "hint": "The amount of money expected for something.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "pride",
+            "hint": "A feeling of deep satisfaction from achievements.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "prime",
+            "hint": "Of the best possible quality; excellent.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "print",
+            "hint": "Produce books or newspapers by mechanical process.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "prior",
+            "hint": "Existing or coming before in time.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "prize",
+            "hint": "A thing given as a reward to the winner.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "proof",
+            "hint": "Evidence establishing a fact or truth.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "proud",
+            "hint": "Feeling deep pleasure or satisfaction.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "pulse",
+            "hint": "The rhythmic throbbing of the arteries.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "queen",
+            "hint": "The female ruler of an independent state.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "query",
+            "hint": "A question, especially one expressing doubt.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "quick",
+            "hint": "Moving fast or doing something in a short time.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "quiet",
+            "hint": "Making little or no noise.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "quilt",
+            "hint": "A warm bed covering made of padding.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "quite",
+            "hint": "To a certain or fairly significant extent.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "quote",
+            "hint": "Repeat or copy out words from a text.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "radio",
+            "hint": "The transmission and reception of electromagnetic waves.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "raise",
+            "hint": "Lift or move to a higher position.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "range",
+            "hint": "The area of variation between upper and lower limits.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "rapid",
+            "hint": "Happening in a short time or at a great speed.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "ratio",
+            "hint": "The relation between two amounts.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "reach",
+            "hint": "Stretch out an arm in order to touch something.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "ready",
+            "hint": "In a suitable state for an activity.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "relax",
+            "hint": "Make or become less tense or anxious.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "reply",
+            "hint": "Say or write something as an answer.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "right",
+            "hint": "Morally good, justified, or acceptable.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "river",
+            "hint": "A large natural stream of water.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "rough",
+            "hint": "Having an uneven or irregular surface.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "round",
+            "hint": "Shaped like a circle or cylinder.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "route",
+            "hint": "A way or course taken in getting from a starting point to a destination.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "royal",
+            "hint": "Having the status of a king or queen.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "scale",
+            "hint": "Each of the small, thin plates protecting the skin of fish.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "scene",
+            "hint": "The place where an incident occurs.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "scope",
+            "hint": "The extent of the area or subject matter.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "score",
+            "hint": "The number of points, goals, or runs achieved.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "sense",
+            "hint": "A faculty by which the body perceives external stimuli.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "serve",
+            "hint": "Perform duties or services for another person.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "seven",
+            "hint": "The number after six.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "shade",
+            "hint": "Comparative darkness caused by shelter from light.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "shaft",
+            "hint": "A long, narrow part or passage.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "shake",
+            "hint": "Move an object up and down or from side to side.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "share",
+            "hint": "A part or portion of a larger amount.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "sharp",
+            "hint": "Having an edge or point that is able to cut or pierce.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "sheep",
+            "hint": "A domesticated ruminant animal with a thick woolly coat.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "sheet",
+            "hint": "A large rectangular piece of cotton or other fabric.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "shelf",
+            "hint": "A flat length of rigid material used for storage.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "shell",
+            "hint": "The hard protective outer case of an animal.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "shift",
+            "hint": "A slight change in position or direction.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "shirt",
+            "hint": "A garment for the upper body.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "shock",
+            "hint": "A sudden upsetting or surprising event.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "shoot",
+            "hint": "Kill or wound with a bullet or arrow.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "shore",
+            "hint": "The land along the edge of a sea or lake.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "short",
+            "hint": "Measuring a small distance from end to end.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "shout",
+            "hint": "Utter a loud call or cry.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "sight",
+            "hint": "The faculty or power of seeing.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "since",
+            "hint": "In the intervening period between a time and now.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "skill",
+            "hint": "The ability to do something well.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "sleep",
+            "hint": "A condition of body and mind that recurs for several hours every night.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "slide",
+            "hint": "Move along a smooth surface while maintaining continuous contact.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "small",
+            "hint": "Of a size that is less than normal or usual.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "smart",
+            "hint": "Having or showing a quick-witted intelligence.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "smile",
+            "hint": "A pleased or kind facial expression.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "smoke",
+            "hint": "The visible vapor and gases from a fire.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "solid",
+            "hint": "Firm and stable in shape; not liquid or fluid.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "solve",
+            "hint": "Find an answer to, explanation for, or means of effectively dealing with.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "sound",
+            "hint": "Vibrations that travel through the air.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "south",
+            "hint": "The direction toward the South Pole.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "space",
+            "hint": "A continuous area or expanse which is free.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "spare",
+            "hint": "Additional to what is required for ordinary use.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "speak",
+            "hint": "Say something in order to convey information.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "speed",
+            "hint": "The rate at which someone or something is able to move.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "spell",
+            "hint": "Write or name the letters that form a word.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "spend",
+            "hint": "Give money to pay for goods or services.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "spent",
+            "hint": "Having been used or expended.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "split",
+            "hint": "Break or cause to break forcibly into parts.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "spoke",
+            "hint": "Past tense of speak.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "sport",
+            "hint": "An activity involving physical exertion and skill.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "staff",
+            "hint": "All the people employed by a particular organization.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "stage",
+            "hint": "A point, period, or step in a process.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "stake",
+            "hint": "A strong wooden or metal post with a point at one end.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "stand",
+            "hint": "Be in an upright position, supported by one's feet.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "start",
+            "hint": "Begin or be reckoned from a particular point in time or space.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "state",
+            "hint": "The particular condition that someone or something is in at a specific time.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "steam",
+            "hint": "The vapor into which water is converted when heated.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "steel",
+            "hint": "A hard, strong, gray or bluish-gray alloy of iron with carbon.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "stick",
+            "hint": "A thin piece of wood that has fallen or been cut from a tree.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "still",
+            "hint": "Not moving or making a sound.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "stock",
+            "hint": "The goods or merchandise kept on the premises of a business.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "stone",
+            "hint": "Hard solid nonmetallic mineral matter of which rock is made.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "stood",
+            "hint": "Past tense of stand.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "store",
+            "hint": "A shop of any size or kind.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "storm",
+            "hint": "A violent disturbance of the atmosphere with strong winds.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "story",
+            "hint": "An account of imaginary or real people and events.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "strip",
+            "hint": "Remove all coverings from.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "stuck",
+            "hint": "Fixed in a particular position or unable to move.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "study",
+            "hint": "The devotion of time and attention to acquiring knowledge.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "style",
+            "hint": "A manner of doing something.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "sugar",
+            "hint": "A sweet crystalline substance.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "suite",
+            "hint": "A set of rooms designated for one person's use.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "super",
+            "hint": "Very good or pleasant; excellent.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "sweet",
+            "hint": "Having the pleasant taste characteristic of sugar or honey.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "table",
+            "hint": "A piece of furniture with a flat top and one or more legs.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "taken",
+            "hint": "Past participle of take.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "taste",
+            "hint": "The sensation of flavor perceived in the mouth.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "teach",
+            "hint": "Impart knowledge to or instruct someone.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "teeth",
+            "hint": "Hard structures in the mouth used for biting and chewing.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "thank",
+            "hint": "Express gratitude to someone.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "theme",
+            "hint": "The subject of a talk, a piece of writing, or an exhibition.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "there",
+            "hint": "In, at, or to that place or position.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "thick",
+            "hint": "With opposite sides or surfaces that are far apart.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "thing",
+            "hint": "An object that one need not or cannot specificially name.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "think",
+            "hint": "Have a particular opinion, belief, or idea about someone or something.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "third",
+            "hint": "Constituting number three in a sequence.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "those",
+            "hint": "Plural of that.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "three",
+            "hint": "The number after two.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "throw",
+            "hint": "Propel something with force through the air by a movement of the arm.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "tight",
+            "hint": "Fixed, fastened, or closed firmly.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "tired",
+            "hint": "In need of sleep or rest.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "title",
+            "hint": "The name of a book, composition, or other artistic work.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "today",
+            "hint": "On or during this present day.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "topic",
+            "hint": "A matter dealt with in a text, discourse, or conversation.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "total",
+            "hint": "The whole amount of something.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "touch",
+            "hint": "Come into or be in physical contact with.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "tough",
+            "hint": "Strong enough to withstand adverse conditions.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "tower",
+            "hint": "A tall, narrow building or part of a building.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "track",
+            "hint": "A rough path or minor road.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "trade",
+            "hint": "The action of buying and selling goods and services.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "train",
+            "hint": "A series of connected railway carriages.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "treat",
+            "hint": "Behave toward or deal with in a certain way.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "trend",
+            "hint": "A general direction in which something is developing or changing.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "trial",
+            "hint": "A formal examination of evidence before a judge.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "tribe",
+            "hint": "A social division in a traditional society.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "trick",
+            "hint": "A cunning or skillful act or scheme intended to deceive.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "trust",
+            "hint": "Firm belief in the reliability, truth, or ability of someone.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "truth",
+            "hint": "The quality or state of being true.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "twice",
+            "hint": "Two times; on two occasions.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "under",
+            "hint": "Extending or directly below something.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "union",
+            "hint": "The action or fact of joining or being joined.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "unity",
+            "hint": "The state of being united or joined as a whole.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "until",
+            "hint": "Up to the point in time or the event mentioned.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "upper",
+            "hint": "Situated above another part.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "upset",
+            "hint": "Make someone unhappy, disappointed, or worried.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "urban",
+            "hint": "Relating to or characteristic of a city or town.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "usage",
+            "hint": "The action of using something or the fact of being used.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "usual",
+            "hint": "Habitually or typically occurring or done.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "valid",
+            "hint": "Having a sound basis in logic or fact.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "value",
+            "hint": "The regard that something is held to deserve.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "video",
+            "hint": "The recording, reproducing, or broadcasting of moving visual images.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "virus",
+            "hint": "An infective agent that typically consists of a nucleic acid molecule.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "visit",
+            "hint": "Go to see and spend time with someone socially.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "vital",
+            "hint": "Absolutely necessary or important.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "voice",
+            "hint": "The sound produced in a person's larynx.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "waste",
+            "hint": "Use or expend carelessly or to no purpose.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "watch",
+            "hint": "Look at or observe attentively over a period of time.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "water",
+            "hint": "A colorless, transparent, odorless liquid.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "wheel",
+            "hint": "A circular object that revolves on an axle.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "where",
+            "hint": "In or to what place or position.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "which",
+            "hint": "Asking for information specifying one or more people or things from a definite set.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "while",
+            "hint": "A period of time.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "white",
+            "hint": "The color of milk or fresh snow.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "whole",
+            "hint": "All of; entire.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "woman",
+            "hint": "An adult female human being.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "world",
+            "hint": "The earth, together with all of its countries and peoples.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "write",
+            "hint": "Mark letters, words, or other symbols on a surface.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "wrong",
+            "hint": "Not correct or true.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "yield",
+            "hint": "Produce or provide a natural, agricultural, or industrial product.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "young",
+            "hint": "Having lived or existed for only a short time.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "youth",
+            "hint": "The period between childhood and adult age.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "zebra",
+            "hint": "An African wild horse with black-and-white stripes.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "zones",
+            "hint": "Areas or stretches of land having a particular characteristic.",
+            "difficulty": "Hard"
+        }
+    ],
+    "6": [
+        {
+            "word": "aboard",
+            "hint": "On or into a ship, aircraft, train, or other vehicle.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "accept",
+            "hint": "Consent to receive a thing offered.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "action",
+            "hint": "The fact or process of doing something.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "active",
+            "hint": "Engaging or ready to engage in physically energetic pursuits.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "advice",
+            "hint": "Guidance or recommendations offered with regard to prudent action.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "afford",
+            "hint": "Have enough money to pay for.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "afraid",
+            "hint": "Feeling fear or anxiety.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "agenda",
+            "hint": "A list of items to be discussed at a formal meeting.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "almost",
+            "hint": "Not quite; very nearly.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "animal",
+            "hint": "A living organism that feeds on organic matter.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "annual",
+            "hint": "Occurring once every year.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "answer",
+            "hint": "A thing said, written, or done to deal with a question.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "around",
+            "hint": "Located or situated on every side.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "arrive",
+            "hint": "Reach a destination.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "aspect",
+            "hint": "A particular part or feature of something.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "assist",
+            "hint": "Help someone, typically by doing a share of the work.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "assume",
+            "hint": "Suppose to be the case, without proof.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "attack",
+            "hint": "Take aggressive military action against.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "attend",
+            "hint": "Be present at an event, meeting, or function.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "avenue",
+            "hint": "A broad road in a town or city, typically tree-lined.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "barely",
+            "hint": "Only just; almost not.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "basket",
+            "hint": "A container used for carrying things, woven from cane or wire.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "battle",
+            "hint": "A sustained fight between large organized armed forces.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "beauty",
+            "hint": "A combination of qualities that pleases the aesthetic senses.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "become",
+            "hint": "Begin to be.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "before",
+            "hint": "During the period of time preceding an event.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "behalf",
+            "hint": "In the interests of a person, group, or principle.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "behind",
+            "hint": "At or to the far side of something.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "belief",
+            "hint": "An acceptance that a statement is true or that something exists.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "better",
+            "hint": "More desirable, satisfactory, or effective.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "beyond",
+            "hint": "At or to the further side of.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "bishop",
+            "hint": "A senior member of the Christian clergy; also a chess piece.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "bottle",
+            "hint": "A container, typically glass or plastic, with a narrow neck.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "bottom",
+            "hint": "The lowest point or part of something.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "bought",
+            "hint": "Past tense of buy.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "branch",
+            "hint": "A part of a tree which grows out from the trunk.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "breath",
+            "hint": "The air taken into or expelled from the lungs.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "bridge",
+            "hint": "A structure carrying a road or path across an obstacle.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "bright",
+            "hint": "Giving out or reflecting a lot of light.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "broken",
+            "hint": "Having been fractured or damaged.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "budget",
+            "hint": "An estimate of income and expenditure for a set period.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "button",
+            "hint": "A small disk or knob sewn onto a garment.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "camera",
+            "hint": "A device for recording visual images.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "campus",
+            "hint": "The grounds and buildings of a university or college.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "cancel",
+            "hint": "Decide that a planned event will not take place.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "carbon",
+            "hint": "The chemical element of atomic number 6.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "castle",
+            "hint": "A large building fortified against attack.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "caught",
+            "hint": "Past tense of catch.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "center",
+            "hint": "The middle point of a circle or sphere.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "chance",
+            "hint": "A possibility of something happening.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "change",
+            "hint": "Make or become different.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "charge",
+            "hint": "Demand as a price from someone for a service.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "choice",
+            "hint": "An act of selecting or making a decision.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "choose",
+            "hint": "Pick out or select from a number of alternatives.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "church",
+            "hint": "A building used for public Christian worship.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "circle",
+            "hint": "A round plane figure whose boundary consists of points equidistant from the center.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "client",
+            "hint": "A person or organization using the services of a professional.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "clinic",
+            "hint": "An establishment or hospital department where outpatients are given treatment.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "coffee",
+            "hint": "A hot drink made from the roasted and ground seeds of a tropical shrub.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "column",
+            "hint": "An upright pillar, typically cylindrical.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "common",
+            "hint": "Occurring, found, or done often; prevalent.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "comply",
+            "hint": "Act in accordance with a wish or command.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "corner",
+            "hint": "A place or angle where two or more sides or edges meet.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "couple",
+            "hint": "Two people or things of the same sort considered together.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "course",
+            "hint": "An area of land or water on which a race is held.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "create",
+            "hint": "Bring something into existence.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "credit",
+            "hint": "The ability of a customer to obtain goods before payment.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "crisis",
+            "hint": "A time of intense difficulty, trouble, or danger.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "critic",
+            "hint": "A person who expresses an unfavorable opinion of something.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "custom",
+            "hint": "A traditional and widely accepted way of behaving.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "damage",
+            "hint": "Physical harm caused to something in such a way as to impair its value.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "danger",
+            "hint": "The possibility of suffering harm or injury.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "debate",
+            "hint": "A formal discussion on a particular topic in a public meeting.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "decade",
+            "hint": "A period of ten years.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "decide",
+            "hint": "Come to a resolution in the mind as a result of consideration.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "defeat",
+            "hint": "Win a victory over someone in a battle or contest.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "defend",
+            "hint": "Resist an attack made on someone or something.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "define",
+            "hint": "State or describe exactly the nature, scope, or meaning of.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "degree",
+            "hint": "The amount, level, or extent to which something happens.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "demand",
+            "hint": "An insistent and peremptory request.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "depend",
+            "hint": "Be controlled or determined by.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "desert",
+            "hint": "A barren area of landscape where little precipitation occurs.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "design",
+            "hint": "A plan or drawing produced to show the look and function of something.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "desire",
+            "hint": "A strong feeling of wanting to have something.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "detail",
+            "hint": "An individual feature, fact, or item.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "device",
+            "hint": "A thing made or adapted for a particular purpose, especially a piece of mechanical equipment.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "dinner",
+            "hint": "The main meal of the day.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "direct",
+            "hint": "Extending or moving in a straight line or by the shortest route.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "doctor",
+            "hint": "A person who is qualified to treat people who are ill.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "dollar",
+            "hint": "The basic monetary unit of the US, Canada, Australia, etc.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "double",
+            "hint": "Consisting of two equal, identical, or similar parts or things.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "driver",
+            "hint": "A person who drives a vehicle.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "during",
+            "hint": "Throughout the course or duration of a period of time.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "easily",
+            "hint": "Without difficulty or effort.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "effect",
+            "hint": "A change which is a result or consequence of an action.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "effort",
+            "hint": "A vigorous or determined attempt.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "either",
+            "hint": "Used before the first of two alternatives.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "eleven",
+            "hint": "The number after ten.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "energy",
+            "hint": "Power derived from the utilization of physical or chemical resources.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "engine",
+            "hint": "A machine with moving parts that converts power into motion.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "enough",
+            "hint": "As much or as many as required.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "entire",
+            "hint": "With no part left out; whole.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "escape",
+            "hint": "Break free from confinement or control.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "estate",
+            "hint": "An extensive area of land in the country.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "except",
+            "hint": "Not including; other than.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "expect",
+            "hint": "Regard something as likely to happen.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "expert",
+            "hint": "A person who has a comprehensive and authoritative knowledge of a skill.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "fabric",
+            "hint": "Cloth or other material produced by weaving or knitting.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "factor",
+            "hint": "A circumstance, fact, or influence that contributes to a result.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "family",
+            "hint": "A group consisting of parents and children living together.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "famous",
+            "hint": "Known about by many people.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "father",
+            "hint": "A male parent.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "fellow",
+            "hint": "A person in the same position, involved in the same activity.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "female",
+            "hint": "Of or denoting the sex that can bear offspring or produce eggs.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "figure",
+            "hint": "A number, especially one which forms part of official statistics.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "finish",
+            "hint": "Bring a task or activity to an end.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "flight",
+            "hint": "The action or process of flying through the air.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "follow",
+            "hint": "Go or come after a person or thing proceeding ahead.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "forest",
+            "hint": "A large area covered chiefly with trees and undergrowth.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "forget",
+            "hint": "Fail to remember.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "formal",
+            "hint": "Done in accordance with rules of convention or etiquette.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "former",
+            "hint": "Having previously filled a particular role or status.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "fourth",
+            "hint": "Constituting number four in a sequence.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "friend",
+            "hint": "A person whom one knows and with whom one has a bond of mutual affection.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "future",
+            "hint": "The time or a period of time following the moment of speaking.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "garden",
+            "hint": "A piece of ground adjoining a house, used for growing flowers or fruit.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "gather",
+            "hint": "Come together; assemble or accumulate.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "gender",
+            "hint": "Either of the two sexes (male and female).",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "gentle",
+            "hint": "Mild in temperament or behavior; kind or tender.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "global",
+            "hint": "Relating to the whole world; worldwide.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "golden",
+            "hint": "Colored or shining like gold.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "ground",
+            "hint": "The solid surface of the earth.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "growth",
+            "hint": "The process of increasing in physical size.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "guilty",
+            "hint": "Culpable of or responsible for a specified wrongdoing.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "hammer",
+            "hint": "A tool with a heavy metal head and a wooden handle.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "handle",
+            "hint": "The part by which a thing is held, carried, or controlled.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "happen",
+            "hint": "Take place; occur.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "health",
+            "hint": "The state of being free from illness or injury.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "height",
+            "hint": "The measurement from base to top.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "hidden",
+            "hint": "Kept out of sight; concealed.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "higher",
+            "hint": "At a more advanced level or greater altitude.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "honest",
+            "hint": "Free of deceit and untruthfulness; sincere.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "impact",
+            "hint": "The action of one object coming forcibly into contact with another.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "import",
+            "hint": "Bring goods or services into a country from abroad for sale.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "income",
+            "hint": "Money received, especially on a regular basis, for work.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "indeed",
+            "hint": "Used to emphasize a statement or response confirming something.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "injury",
+            "hint": "An instance of being injured.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "inside",
+            "hint": "The inner side or surface of something.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "intent",
+            "hint": "Intention or purpose.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "invest",
+            "hint": "Put money into schemes or shares with the expectation of profit.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "island",
+            "hint": "A piece of land surrounded by water.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "itself",
+            "hint": "Used to refer to something mentioned without identifying as male or female.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "jacket",
+            "hint": "An outer garment extending either to the waist or the hips.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "jungle",
+            "hint": "An area of land overgrown with dense forest and tangled vegetation.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "junior",
+            "hint": "For or relating to young people.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "keeper",
+            "hint": "A person who manages or looks after something.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "knight",
+            "hint": "A man who served his sovereign or lord as a mounted soldier in armor.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "laptop",
+            "hint": "A computer that is portable and suitable for use while traveling.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "launch",
+            "hint": "Set a boat or ship in motion into the water.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "lawyer",
+            "hint": "A person who practices or studies law.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "leader",
+            "hint": "The person who leads or commands a group.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "league",
+            "hint": "A group of sports clubs which play each other over a period.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "legacy",
+            "hint": "An amount of money or property left to someone in a will.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "legend",
+            "hint": "A traditional story sometimes popularly regarded as historical but unauthenticated.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "length",
+            "hint": "The measurement or extent of something from end to end.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "lesson",
+            "hint": "A period of learning or teaching.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "letter",
+            "hint": "A written message addressed to a person or organization.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "likely",
+            "hint": "Such as well might happen or be true; probable.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "liquid",
+            "hint": "A substance that flows freely but is of constant volume, like water or oil.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "listen",
+            "hint": "Give one's attention to a sound.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "little",
+            "hint": "Small in size, amount, or degree.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "living",
+            "hint": "An income sufficient to live on.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "lovely",
+            "hint": "Exquisitely beautiful.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "luxury",
+            "hint": "The state of great comfort and extravagant living.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "manage",
+            "hint": "Be in charge of a business, organization, or undertaking.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "manner",
+            "hint": "A way in which a thing is done or happens.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "market",
+            "hint": "A regular gathering of people for the purchase and sale of provisions.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "matrix",
+            "hint": "An environment or material in which something develops; a grid.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "matter",
+            "hint": "Physical substance in general, as distinct from mind and spirit.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "medium",
+            "hint": "An agency or means of doing something.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "member",
+            "hint": "A person, animal, or plant belonging to a particular group.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "memory",
+            "hint": "The faculty by which the mind stores and remembers information.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "mental",
+            "hint": "Relating to the mind.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "merely",
+            "hint": "Just; only.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "method",
+            "hint": "A particular form of procedure for accomplishing or approaching something.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "middle",
+            "hint": "At an equal distance from the extremities of something.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "minute",
+            "hint": "A period of time equal to sixty seconds.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "mirror",
+            "hint": "A reflective surface, now typically of glass coated with a metal amalgam.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "mobile",
+            "hint": "Able to move or be moved freely or easily.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "modern",
+            "hint": "Relating to the present or recent times.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "moment",
+            "hint": "A very brief period of time.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "mother",
+            "hint": "A female parent.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "motion",
+            "hint": "The action or process of moving or being moved.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "museum",
+            "hint": "A building in which objects of historical, scientific, or artistic interest are stored.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "mutual",
+            "hint": "Held in common by two or more parties.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "myself",
+            "hint": "Used by a speaker to refer to himself or herself.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "narrow",
+            "hint": "Of small width in proportion to length or height.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "native",
+            "hint": "A person born in a specified place or associated with a place by birth.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "nature",
+            "hint": "The phenomena of the physical world collectively.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "nearly",
+            "hint": "Very close to; almost.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "nobody",
+            "hint": "No person; no one.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "normal",
+            "hint": "Conforming to a standard; usual, typical, or expected.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "notice",
+            "hint": "The fact of observing or paying attention to something.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "number",
+            "hint": "An arithmetical value, expressed by a word, symbol, or figure.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "object",
+            "hint": "A material thing that can be seen and touched.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "obtain",
+            "hint": "Get, acquire, or secure something.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "office",
+            "hint": "A room, set of rooms, or building used as a place for commercial work.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "online",
+            "hint": "Connected to a computer, a computer network, or the internet.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "option",
+            "hint": "A thing that is or may be chosen.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "orange",
+            "hint": "A large round juicy citrus fruit with a tough bright reddish-yellow rind.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "origin",
+            "hint": "The point or place where something begins, arises, or is derived.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "output",
+            "hint": "The amount of something produced by a person, machine, or industry.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "palace",
+            "hint": "The official residence of a sovereign, archbishop, or bishop.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "parade",
+            "hint": "A public procession, especially one celebrating a special day or event.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "parent",
+            "hint": "A father or mother.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "patent",
+            "hint": "A government authority or license conferring a right or title.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "pencil",
+            "hint": "An instrument for writing or drawing.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "people",
+            "hint": "Human beings in general or considered as a group.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "period",
+            "hint": "A length or portion of time.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "permit",
+            "hint": "Give authorization or consent to someone to do something.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "person",
+            "hint": "A human being regarded as an individual.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "phrase",
+            "hint": "A small group of words standing together as a conceptual unit.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "planet",
+            "hint": "A celestial body moving in an elliptical orbit round a star.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "player",
+            "hint": "A person who takes part in a sport or game.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "please",
+            "hint": "Used in polite requests or questions.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "plenty",
+            "hint": "A large or sufficient amount or quantity; more than enough.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "pocket",
+            "hint": "A small bag sewn into or on clothing, used for carrying small articles.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "police",
+            "hint": "The civil force of a state, responsible for the prevention and detection of crime.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "policy",
+            "hint": "A course or principle of action adopted or proposed by a government.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "prefer",
+            "hint": "Like one thing or person better than another or others.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "pretty",
+            "hint": "Attractive in a delicate way without being truly beautiful.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "prison",
+            "hint": "A building in which people are legally held as a punishment for a crime.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "profit",
+            "hint": "A financial gain, especially the difference between the amount earned and the amount spent.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "proper",
+            "hint": "Truly what something is said or regarded to be; genuine.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "public",
+            "hint": "Of or concerning the people as a whole.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "pursue",
+            "hint": "Follow someone or something in order to catch or attack them.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "quaint",
+            "hint": "Attractively unusual or old-fashioned.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "quartz",
+            "hint": "A hard white or colorless mineral consisting of silicon dioxide.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "random",
+            "hint": "Made, done, happening, or chosen without method or conscious decision.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "rarely",
+            "hint": "Not often; seldom.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "rather",
+            "hint": "Used to indicate one's preference in a particular matter.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "rating",
+            "hint": "A classification or ranking of someone or something based on a comparative assessment.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "reader",
+            "hint": "A person who reads.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "really",
+            "hint": "In actual fact, as opposed to what is said or imagined to be the case.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "reason",
+            "hint": "A cause, explanation, or justification for an action or event.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "recall",
+            "hint": "Bring a fact, event, or situation back into one's mind.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "recent",
+            "hint": "Having happened, begun, or been done a short time ago.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "record",
+            "hint": "A thing constituting a piece of evidence about the past.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "reduce",
+            "hint": "Make smaller or less in amount, degree, or size.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "reform",
+            "hint": "Make changes in something in order to improve it.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "regard",
+            "hint": "Consider or think of in a specified way.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "region",
+            "hint": "An area or division, especially part of a country or the world.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "relate",
+            "hint": "Make or show a connection between.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "relief",
+            "hint": "A feeling of reassurance and relaxation following release from anxiety.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "remain",
+            "hint": "Continue to possess a particular quality or be in a particular state.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "remark",
+            "hint": "Say something as a comment; mention.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "remind",
+            "hint": "Cause someone to remember someone or something.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "remote",
+            "hint": "Situated far from the main centers of population; distant.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "remove",
+            "hint": "Take something away or off from the position occupied.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "repair",
+            "hint": "Fix or mend a thing suffering from damage or a fault.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "repeat",
+            "hint": "Say or do something again or more than once.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "report",
+            "hint": "Give a spoken or written account of something that one has observed.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "rescue",
+            "hint": "Save someone from a dangerous or distressing situation.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "resort",
+            "hint": "A place that is a popular destination for vacations.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "result",
+            "hint": "A consequence, effect, or outcome of something.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "retail",
+            "hint": "The sale of goods to the public in relatively small quantities for use or consumption.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "return",
+            "hint": "Come or go back to a place or person.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "reveal",
+            "hint": "Make previously unknown or secret information known to others.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "review",
+            "hint": "A formal assessment or examination of something with the possibility of change.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "reward",
+            "hint": "A thing given in recognition of one's service, effort, or achievement.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "rhythm",
+            "hint": "A strong, regular, repeated pattern of movement or sound.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "robust",
+            "hint": "Strong and healthy; vigorous.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "rocket",
+            "hint": "A cylindrical projectile that can be propelled to a great height or distance.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "roller",
+            "hint": "A cylinder that rotates about a central axis and is used in various machines.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "rubber",
+            "hint": "A tough elastic polymeric substance made from the latex of a tropical plant.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "rugged",
+            "hint": "Having a broken, rocky, and uneven surface.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "safety",
+            "hint": "The condition of being protected from or unlikely to cause danger.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "salary",
+            "hint": "A fixed regular payment, typically paid on a monthly basis.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "sample",
+            "hint": "A small part or quantity intended to show what the whole is like.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "saving",
+            "hint": "An economy or reduction in money, time, or another resource.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "scheme",
+            "hint": "A large-scale systematic plan or arrangement.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "school",
+            "hint": "An institution for educating children.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "screen",
+            "hint": "A flat surface on which images from a computer or TV are displayed.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "search",
+            "hint": "Try to find something by looking or otherwise seeking carefully and thoroughly.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "season",
+            "hint": "Each of the four divisions of the year.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "second",
+            "hint": "Constituting number two in a sequence.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "sector",
+            "hint": "An area or portion that is distinct from others.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "secure",
+            "hint": "Fixed or fastened so as not to give way.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "select",
+            "hint": "Carefully choose as being the best or most suitable.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "seller",
+            "hint": "A person who sells something.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "senior",
+            "hint": "Of or for older or more experienced people.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "series",
+            "hint": "A number of things, events, or people of a similar kind or related nature.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "server",
+            "hint": "A computer or computer program which manages access to a centralized resource.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "settle",
+            "hint": "Resolve or reach an agreement about an argument or problem.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "severe",
+            "hint": "Very great; intense.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "sexual",
+            "hint": "Relating to the instincts, physiological processes, and activities connected with physical attraction.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "shared",
+            "hint": "Jointly used or experienced.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "sheets",
+            "hint": "Large rectangular pieces of cotton or other fabric.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "should",
+            "hint": "Used to indicate obligation, duty, or correctness.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "shower",
+            "hint": "A brief period of rain or a bath in which water is sprayed from above.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "signal",
+            "hint": "A gesture, action, or sound that is used to convey information or instructions.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "silent",
+            "hint": "Not making or accompanied by any sound.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "silver",
+            "hint": "A precious shiny grayish-white metal.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "simple",
+            "hint": "Easily understood or done; presenting no difficulty.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "simply",
+            "hint": "In a straightforward or plain manner.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "single",
+            "hint": "Only one; not one of several.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "sister",
+            "hint": "A woman or girl in relation to other daughters and sons of her parents.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "slight",
+            "hint": "Small in degree; inconsiderable.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "smooth",
+            "hint": "Having an even and regular surface or consistency.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "social",
+            "hint": "Relating to society or its organization.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "source",
+            "hint": "A place, person, or thing from which something comes or can be obtained.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "speech",
+            "hint": "The expression of or the ability to express thoughts and feelings by articulate sounds.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "spirit",
+            "hint": "The nonphysical part of a person which is the seat of emotions and character.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "spoken",
+            "hint": "Uttered by the living voice; oral.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "spread",
+            "hint": "Open out so as to extend over a larger area.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "spring",
+            "hint": "The season after winter and before summer.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "square",
+            "hint": "A plane figure with four equal straight sides and four right angles.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "stable",
+            "hint": "Not likely to change or fail; firmly established.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "status",
+            "hint": "The relative social, professional, or other standing of someone or something.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "steady",
+            "hint": "Firmly fixed, supported, or balanced; not shaking or rocking.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "stolen",
+            "hint": "Taken without permission or legal right.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "stream",
+            "hint": "A small, narrow river.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "street",
+            "hint": "A public road in a city or town.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "stress",
+            "hint": "Pressure or tension exerted on a material object.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "strict",
+            "hint": "Demanding that rules concerning behavior are obeyed and observed.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "strike",
+            "hint": "Hit forcibly and deliberately with one's hand or a weapon.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "string",
+            "hint": "Material consisting of threads of cotton, hemp, or other material twisted together.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "strong",
+            "hint": "Having the power to move heavy weights or perform other physically demanding tasks.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "studio",
+            "hint": "A room where an artist, photographer, sculptor, etc., works.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "submit",
+            "hint": "Accept or yield to a superior force or to the authority of another person.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "sudden",
+            "hint": "Occurring or done quickly and unexpectedly or without warning.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "suffer",
+            "hint": "Experience or be subjected to something bad or unpleasant.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "summer",
+            "hint": "The warmest season of the year.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "summit",
+            "hint": "The highest point of a hill or mountain.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "supply",
+            "hint": "Make something needed or wanted available to someone.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "surely",
+            "hint": "Used to emphasize the speaker's firm belief that something is the case.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "survey",
+            "hint": "Look closely at or examine someone or something.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "switch",
+            "hint": "A device for making and breaking the connection in an electric circuit.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "symbol",
+            "hint": "A thing that represents or stands for something else.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "system",
+            "hint": "A set of connected things or parts forming a complex whole.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "tablet",
+            "hint": "A flat slab of stone, clay, or wood, used especially for an inscription.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "target",
+            "hint": "A person, object, or place selected as the aim of an attack.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "taught",
+            "hint": "Past tense of teach.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "tenant",
+            "hint": "A person who occupies land or property rented from a landlord.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "tender",
+            "hint": "Showing gentleness and concern or sympathy.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "tennis",
+            "hint": "A game in which two or four players use rackets to hit a ball over a net.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "theory",
+            "hint": "A supposition or a system of ideas intended to explain something.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "thirty",
+            "hint": "The number after twenty-nine.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "though",
+            "hint": "Despite the fact that; although.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "thread",
+            "hint": "A long, thin strand of cotton, nylon, or other fibers.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "threat",
+            "hint": "A statement of an intention to inflict pain, injury, damage, or other hostile action.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "throat",
+            "hint": "The passage which leads from the back of the mouth of a person or animal.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "ticket",
+            "hint": "A piece of paper or card that gives the holder a certain right.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "timely",
+            "hint": "Done or occurring at a favorable or useful time; opportune.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "timing",
+            "hint": "The choice, judgment, or control of when something should be done.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "toward",
+            "hint": "In the direction of.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "travel",
+            "hint": "Make a journey, typically of some length or abroad.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "treaty",
+            "hint": "A formally concluded and ratified agreement between countries.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "triple",
+            "hint": "Consisting of or involving three parts, things, or people.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "tunnel",
+            "hint": "An artificial underground passage.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "twelve",
+            "hint": "The number after eleven.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "twenty",
+            "hint": "The number after nineteen.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "unable",
+            "hint": "Lacking the skill, means, or opportunity to do something.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "unique",
+            "hint": "Being the only one of its kind; unlike anything else.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "unless",
+            "hint": "Except if.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "unlike",
+            "hint": "Not like; different from.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "update",
+            "hint": "Make something more modern or up to date.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "useful",
+            "hint": "Able to be used for a practical purpose or in several ways.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "valley",
+            "hint": "A low area of land between hills or mountains.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "varied",
+            "hint": "Incorporating a number of different types or elements.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "vector",
+            "hint": "A quantity having direction as well as magnitude.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "velvet",
+            "hint": "A closely woven fabric of silk, cotton, or nylon, that has a thick short pile on one side.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "vessel",
+            "hint": "A ship or large boat.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "victim",
+            "hint": "A person harmed, injured, or killed as a result of a crime.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "video",
+            "hint": "The recording, reproducing, or broadcasting of moving visual images.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "vision",
+            "hint": "The faculty or state of being able to see.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "visual",
+            "hint": "Relating to seeing or sight.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "volume",
+            "hint": "The amount of space that a substance or object occupies.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "walker",
+            "hint": "A person who walks, especially for exercise or enjoyment.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "wealth",
+            "hint": "An abundance of valuable possessions or money.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "weekly",
+            "hint": "Done, produced, or occurring once a week.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "weight",
+            "hint": "A body's relative mass or the quantity of matter contained by it.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "wholly",
+            "hint": "Entirely; fully.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "window",
+            "hint": "An opening in a wall or door that is fitted with glass.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "winner",
+            "hint": "A person or thing that wins something.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "winter",
+            "hint": "The coldest season of the year.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "within",
+            "hint": "Inside the range of.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "wonder",
+            "hint": "A feeling of amazement and admiration.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "worker",
+            "hint": "A person who does a specified type of work or who works in a specified way.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "writer",
+            "hint": "A person who has written a particular text.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "yearly",
+            "hint": "Happening or produced once a year.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "yellow",
+            "hint": "The color of ripe lemons or egg yolks.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "yields",
+            "hint": "Produces or provides a natural, agricultural, or industrial product.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "zenith",
+            "hint": "The time at which something is most powerful or successful.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "zigzag",
+            "hint": "A line or course having abrupt alternate right and left turns.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "zodiac",
+            "hint": "A belt of the heavens within about 8° either side of the ecliptic.",
+            "difficulty": "Hard"
+        }
+    ],
+    "7": [
+        {
+            "word": "ability",
+            "hint": "Possession of the means or skill to do something.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "absence",
+            "hint": "The state of being away from a place or person.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "academy",
+            "hint": "A place of study or training in a special field.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "account",
+            "hint": "A report or description of an event or experience.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "accused",
+            "hint": "A person or group instituted with a crime or offense.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "achieve",
+            "hint": "Successfully bring about or reach by effort, skill, or courage.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "acquire",
+            "hint": "Buy or obtain for oneself.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "address",
+            "hint": "The particulars of the place where someone lives.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "advance",
+            "hint": "Move forward in a purposeful way.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "adverse",
+            "hint": "Preventing success or development; harmful; unfavorable.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "advised",
+            "hint": "Having been offered suggestions about the best course of action.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "against",
+            "hint": "In opposition to.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "airline",
+            "hint": "An organization providing a regular public service of air transport.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "airport",
+            "hint": "A complex of runways and buildings for the take-off and landing of aircraft.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "alcohol",
+            "hint": "A colorless volatile flammable liquid which is the intoxicating constituent of wine, beer, and spirits.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "alleged",
+            "hint": "Said, without proof, to have taken place or to have a specified illegal or undesirable quality.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "already",
+            "hint": "Before or by now or the time in question.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "amateur",
+            "hint": "A person who engages in a pursuit on an unpaid rather than a professional basis.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "analyze",
+            "hint": "Examine methodically and in detail.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "ancient",
+            "hint": "Belonging to the very distant past.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "another",
+            "hint": "Used to refer to an additional person or thing of the same type.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "anxiety",
+            "hint": "A feeling of worry, nervousness, or unease.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "anybody",
+            "hint": "Anyone.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "applied",
+            "hint": "Put to practical use as opposed to being theoretical.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "arrange",
+            "hint": "Put things in a neat, attractive, or required order.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "arrival",
+            "hint": "The action or process of arriving.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "article",
+            "hint": "A particular item or object.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "assault",
+            "hint": "Make a physical attack on.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "assumed",
+            "hint": "Supposed to be the case, without proof.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "attempt",
+            "hint": "Make an effort to achieve or complete something.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "attract",
+            "hint": "Cause to come to a place or participate in a venture.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "auction",
+            "hint": "A public sale in which goods are sold to the highest bidder.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "average",
+            "hint": "A number expressing the central or typical value in a set of data.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "balance",
+            "hint": "An even distribution of weight enabling someone or something to remain upright and steady.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "banking",
+            "hint": "The business conducted or services offered by a bank.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "barrier",
+            "hint": "A fence or other obstacle that prevents movement or access.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "battery",
+            "hint": "A container consisting of one or more cells, in which chemical energy is converted into electricity.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "because",
+            "hint": "For the reason that; since.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "bedroom",
+            "hint": "A room used for sleeping in.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "believe",
+            "hint": "Accept that a statement is true or that someone is telling the truth.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "beneath",
+            "hint": "Extending or directly underneath.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "benefit",
+            "hint": "An advantage or profit gained from something.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "between",
+            "hint": "At, into, or across the space separating two objects or regions.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "billion",
+            "hint": "The number equivalent to a thousand million.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "biology",
+            "hint": "The study of living organisms.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "blanket",
+            "hint": "A large piece of woolen or similar material used as a bed covering.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "brother",
+            "hint": "A man or boy in relation to other sons and daughters of his parents.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "brought",
+            "hint": "Past tense of bring.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "cabinet",
+            "hint": "A cupboard with shelves or drawers for storing or displaying articles.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "calorie",
+            "hint": "Either of two units of heat energy.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "campaign",
+            "hint": "A series of military operations intended to achieve a particular objective.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "capable",
+            "hint": "Having the ability, fitness, or quality necessary to do or achieve a specified thing.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "capital",
+            "hint": "The most important city or town of a country or region.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "captain",
+            "hint": "The person in command of a ship.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "capture",
+            "hint": "Take into one's possession or control by force.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "careful",
+            "hint": "Making sure of avoiding potential danger, mishap, or harm.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "central",
+            "hint": "Of, at, or forming the center.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "certain",
+            "hint": "Able to be relied on to happen or be the case.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "chamber",
+            "hint": "A large room used for formal or public events.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "channel",
+            "hint": "A length of water wider than a strait, joining two larger areas of water.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "chapter",
+            "hint": "A main division of a book.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "charity",
+            "hint": "The voluntary giving of help to those in need.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "chicken",
+            "hint": "A domestic fowl kept for its eggs or meat.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "circuit",
+            "hint": "A roughly circular line, route, or movement that starts and finishes at the same place.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "classic",
+            "hint": "Judged over a period of time to be of the highest quality.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "climate",
+            "hint": "The weather conditions prevailing in an area in general.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "clothes",
+            "hint": "Items worn to cover the body.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "collect",
+            "hint": "Bring or gather together.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "college",
+            "hint": "An educational institution or establishment.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "combine",
+            "hint": "Join or merge to form a single unit or substance.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "comfort",
+            "hint": "A state of physical ease and freedom from pain or constraint.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "command",
+            "hint": "Give an authoritative order.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "comment",
+            "hint": "A verbal or written remark expressing an opinion or reaction.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "company",
+            "hint": "A commercial business.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "compare",
+            "hint": "Estimate, measure, or note the similarity or dissimilarity between.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "compete",
+            "hint": "Strive to gain or win something by defeating others.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "complex",
+            "hint": "Consisting of many different and connected parts.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "concept",
+            "hint": "An abstract idea; a general notion.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "concern",
+            "hint": "Relate to; be about.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "concert",
+            "hint": "A musical performance given in public.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "conduct",
+            "hint": "The manner in which a person behaves.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "confirm",
+            "hint": "Establish the truth or correctness of something previously believed.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "connect",
+            "hint": "Bring together or into contact so that a real or notional link is established.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "consent",
+            "hint": "Permission for something to happen or agreement to do something.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "consist",
+            "hint": "Be composed or made up of.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "contact",
+            "hint": "The state or condition of physical touching.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "contain",
+            "hint": "Have or hold within.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "content",
+            "hint": "In a state of peaceful happiness.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "contest",
+            "hint": "An event in which people compete for supremacy.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "context",
+            "hint": "The circumstances that form the setting for an event, statement, or idea.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "control",
+            "hint": "The power to influence or direct people's behavior.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "convert",
+            "hint": "Cause to change in form, character, or function.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "correct",
+            "hint": "Free from error; true.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "council",
+            "hint": "An advisory, deliberative, or legislative body of people.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "counter",
+            "hint": "A long flat-topped fixture in a shop across which business is conducted.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "country",
+            "hint": "A nation with its own government, occupying a particular territory.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "crucial",
+            "hint": "Decisive or critical, especially in the success or failure of something.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "crystal",
+            "hint": "A piece of a homogeneous solid substance having a natural geometrically regular form.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "culture",
+            "hint": "The arts and other manifestations of human intellectual achievement regarded collectively.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "current",
+            "hint": "Belonging to the present time; happening or being used now.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "cutting",
+            "hint": "The action of someone or something that cuts.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "cycling",
+            "hint": "The sport or activity of riding a bicycle.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "dealing",
+            "hint": "The activity of buying and selling a particular commodity.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "decided",
+            "hint": "Definite; unquestionable.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "decline",
+            "hint": "Become smaller, fewer, or less; decrease.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "deliver",
+            "hint": "Bring and hand over a letter, parcel, or goods to the proper recipient.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "density",
+            "hint": "The degree of compactness of a substance.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "deposit",
+            "hint": "A sum of money placed or kept in a bank account.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "desktop",
+            "hint": "The working area of a computer screen.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "despite",
+            "hint": "Without being affected by; in spite of.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "destroy",
+            "hint": "Put an end to the existence of something by damaging or attacking it.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "develop",
+            "hint": "Grow or cause to grow and become more mature or advanced.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "diamond",
+            "hint": "A precious stone consisting of a clear and colorless crystalline form of pure carbon.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "digital",
+            "hint": "Expressed as series of the digits 0 and 1.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "display",
+            "hint": "A collection of objects arranged for public viewing.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "dispute",
+            "hint": "A disagreement, argument, or debate.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "distant",
+            "hint": "Far away in space or time.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "diverse",
+            "hint": "Showing a great deal of variety; very different.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "driving",
+            "hint": "The control and operation of a motor vehicle.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "dynamic",
+            "hint": "Characterized by constant change, activity, or progress.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "economy",
+            "hint": "The wealth and resources of a country or region.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "edition",
+            "hint": "A particular form or version of a published text.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "element",
+            "hint": "A part or aspect of something abstract, especially one that is essential or characteristic.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "enhance",
+            "hint": "Intensify, increase, or further improve the quality of.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "evening",
+            "hint": "The period of time at the end of the day.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "evident",
+            "hint": "Plain or obvious; clearly seen or understood.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "exactly",
+            "hint": "Used to emphasize the accuracy of a figure or description.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "examine",
+            "hint": "Inspect someone or something in detail to determine their condition.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "example",
+            "hint": "A thing characteristic of its kind or illustrating a general rule.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "exclude",
+            "hint": "Deny someone access to or bar someone from a place.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "exhaust",
+            "hint": "Waste gases or air expelled from an engine.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "exhibit",
+            "hint": "Publicly display in an art gallery or museum.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "expense",
+            "hint": "The cost required for something; the money spent on something.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "explain",
+            "hint": "Make an idea or situation clear to someone by describing it in more detail.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "explore",
+            "hint": "Travel in or through an unfamiliar area in order to learn about it.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "express",
+            "hint": "Convey a thought or feeling in words or by gestures.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "extreme",
+            "hint": "Reaching a high or the highest degree; very great.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "factory",
+            "hint": "A building or group of buildings where goods are manufactured.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "failure",
+            "hint": "Lack of success.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "fashion",
+            "hint": "A popular trend, especially in styles of dress.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "feather",
+            "hint": "Any of the flat appendages growing from a bird's skin.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "federal",
+            "hint": "Relating to a system of government.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "feeling",
+            "hint": "An emotional state or reaction.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "fiction",
+            "hint": "Literature in the form of prose that describes imaginary events.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "finally",
+            "hint": "After a long time, typically when there has been difficulty or delay.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "finance",
+            "hint": "The management of large amounts of money.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "finding",
+            "hint": "The action of finding someone or something.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "fitness",
+            "hint": "The condition of being physically fit and healthy.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "foreign",
+            "hint": "Of, from, in, or characteristic of a country or language other than one's own.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "forever",
+            "hint": "For all future time; for always.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "formula",
+            "hint": "A mathematical relationship or rule expressed in symbols.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "fortune",
+            "hint": "Chance or luck as an external, arbitrary force affecting human affairs.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "forward",
+            "hint": "In the direction that one is facing or traveling.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "freedom",
+            "hint": "The power or right to act, speak, or think as one wants.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "further",
+            "hint": "At, to, or by a greater distance.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "gallery",
+            "hint": "A room or building for the display or sale of works of art.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "general",
+            "hint": "Affecting or concerning all or most people or things.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "genuine",
+            "hint": "Truly what something is said to be; authentic.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "greater",
+            "hint": "More than average in size, amount, or degree.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "healthy",
+            "hint": "In good health.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "history",
+            "hint": "The study of past events.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "holiday",
+            "hint": "A day of festivity or recreation.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "honesty",
+            "hint": "The quality of being honest.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "hopeful",
+            "hint": "Feeling or inspiring optimism about a future event.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "however",
+            "hint": "Used to introduce a statement that contrasts with what has just been said.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "hundred",
+            "hint": "The number equivalent to ten tens.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "husband",
+            "hint": "A married man in relation to his spouse.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "illegal",
+            "hint": "Contrary to or forbidden by law.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "imagine",
+            "hint": "Form a mental image or concept of.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "improve",
+            "hint": "Make or become better.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "include",
+            "hint": "Comprise or contain as part of a whole.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "initial",
+            "hint": "Existing or occurring at the beginning.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "insight",
+            "hint": "A deep understanding of a person or thing.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "instead",
+            "hint": "As an alternative or substitute.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "intense",
+            "hint": "Of extreme force, degree, or strength.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "involve",
+            "hint": "Include something as a necessary part or result.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "journal",
+            "hint": "A daily record of news and events of a personal nature.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "journey",
+            "hint": "An act of traveling from one place to another.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "justice",
+            "hint": "Just behavior or treatment.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "justify",
+            "hint": "Show or prove to be right or reasonable.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "kingdom",
+            "hint": "A country, state, or territory ruled by a king or queen.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "kitchen",
+            "hint": "A room or area where food is prepared and cooked.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "lantern",
+            "hint": "A portable lamp with a protective case.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "learned",
+            "hint": "Having acquired knowledge through study.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "liberal",
+            "hint": "Open to new behavior or opinions and willing to discard traditional values.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "liberty",
+            "hint": "The state of being free within society.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "library",
+            "hint": "A building or room containing collections of books.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "license",
+            "hint": "A permit from an authority to own or use something.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "logical",
+            "hint": "According to the rules of logic or formal argument.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "loyalty",
+            "hint": "A strong feeling of support or allegiance.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "machine",
+            "hint": "An apparatus using mechanical power to perform a particular task.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "manager",
+            "hint": "A person responsible for controlling or administering an organization.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "massive",
+            "hint": "Large and heavy or solid.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "maximum",
+            "hint": "The greatest amount, size, or intensity possible or attained.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "meaning",
+            "hint": "What is meant by a word, text, concept, or action.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "measure",
+            "hint": "Ascertain the size, amount, or degree of something.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "medical",
+            "hint": "Relating to the science or practice of medicine.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "meeting",
+            "hint": "An assembly of people for a particular purpose.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "mention",
+            "hint": "Refer to something briefly and without going into detail.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "message",
+            "hint": "A verbal, written, or recorded communication sent to a recipient.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "million",
+            "hint": "The number equivalent to a thousand thousands.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "mineral",
+            "hint": "A solid inorganic substance of natural occurrence.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "minimum",
+            "hint": "The least or smallest amount or quantity possible.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "mission",
+            "hint": "An important assignment given to a person or group.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "mistake",
+            "hint": "An action or judgment that is misguided or wrong.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "monitor",
+            "hint": "An instrument or device used for observing, checking, or keeping a record of a process.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "morning",
+            "hint": "The period of time between sunrise and noon.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "musical",
+            "hint": "Relating to music.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "mystery",
+            "hint": "Something that is difficult or impossible to understand or explain.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "natural",
+            "hint": "Existing in or caused by nature; not made or caused by humankind.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "neither",
+            "hint": "Not the one nor the other of two people or things.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "network",
+            "hint": "A group or system of interconnected people or things.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "neutral",
+            "hint": "Not helping or supporting either side in a conflict or disagreement.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "nothing",
+            "hint": "Not anything; no single thing.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "nowhere",
+            "hint": "Not in or to any place.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "nuclear",
+            "hint": "Relating to the nucleus of an atom.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "obvious",
+            "hint": "Easily perceived or understood; clear, self-evident, or apparent.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "officer",
+            "hint": "A person holding a position of authority in an organization.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "opening",
+            "hint": "An aperture or gap, especially one allowing access.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "operate",
+            "hint": "Control the functioning of a machine, process, or system.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "opinion",
+            "hint": "A view or judgment formed about something, not necessarily based on fact.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "optical",
+            "hint": "Relating to sight, especially in relation to the physical action of light.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "organic",
+            "hint": "Relating to or derived from living matter.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "outcome",
+            "hint": "The way a thing turns out; a consequence.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "outline",
+            "hint": "A line or set of lines enclosing or indicating the shape of an object.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "outside",
+            "hint": "The external side or surface of something.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "overall",
+            "hint": "Taking everything into account.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "package",
+            "hint": "An object or group of objects wrapped in paper or packed in a box.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "parking",
+            "hint": "The action of stopping and leaving a vehicle.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "partial",
+            "hint": "Existing only in part; incomplete.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "partner",
+            "hint": "A person who takes part in an undertaking with another or others.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "passage",
+            "hint": "The action or process of moving through or past something.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "passion",
+            "hint": "Strong and barely controllable emotion.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "passive",
+            "hint": "Accepting or allowing what happens or what others do, without active response.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "patient",
+            "hint": "Able to accept or tolerate delays or suffering without becoming annoyed.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "pattern",
+            "hint": "A repeated decorative design.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "payment",
+            "hint": "The action or process of paying someone or something.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "perfect",
+            "hint": "Having all the required or desirable elements.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "perform",
+            "hint": "Carry out, accomplish, or fulfill an action or task.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "perhaps",
+            "hint": "Used to express uncertainty or possibility.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "physics",
+            "hint": "The branch of science concerned with the nature and properties of matter and energy.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "picture",
+            "hint": "A painting or drawing.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "plastic",
+            "hint": "A synthetic material made from a wide range of organic polymers.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "popular",
+            "hint": "Liked, admired, or enjoyed by many people.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "precise",
+            "hint": "Marked by exactness and accuracy of expression or detail.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "predict",
+            "hint": "Say or estimate that a specified thing will happen in the future.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "prepare",
+            "hint": "Make something ready for use or consideration.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "present",
+            "hint": "Existing or occurring now.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "prevent",
+            "hint": "Keep something from happening or arising.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "primary",
+            "hint": "Of chief importance; principal.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "private",
+            "hint": "Belonging to or for the use of one particular person or group only.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "problem",
+            "hint": "A matter or situation regarded as unwelcome or harmful and needing to be overcome.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "process",
+            "hint": "A series of actions or steps taken in order to achieve a particular end.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "produce",
+            "hint": "Make or manufacture from components or raw materials.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "product",
+            "hint": "An article or substance that is manufactured or refined for sale.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "profile",
+            "hint": "An outline of something, especially a person's face, as seen from one side.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "program",
+            "hint": "A set of related measures or activities with a particular long-term aim.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "project",
+            "hint": "An individual or collaborative enterprise that is carefully planned.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "promise",
+            "hint": "A declaration or assurance that one will do a particular thing.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "promote",
+            "hint": "Further the progress of something; support or encourage.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "protect",
+            "hint": "Keep safe from harm or injury.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "protein",
+            "hint": "Large molecules composed of one or more long chains of amino acids.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "provide",
+            "hint": "Make available for use; supply.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "publish",
+            "hint": "Prepare and issue for public sale, distribution, or readership.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "purpose",
+            "hint": "The reason for which something is done or created.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "quality",
+            "hint": "The standard of something as measured against other things of a similar kind.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "quarter",
+            "hint": "Each of four equal or corresponding parts into which something is divided.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "quietly",
+            "hint": "In a manner that makes little or no noise.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "radical",
+            "hint": "Relating to or affecting the fundamental nature of something.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "railway",
+            "hint": "A track made of steel rails along which trains run.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "rainbow",
+            "hint": "An arch of colors visible in the sky.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "reality",
+            "hint": "The world or the state of things as they actually exist.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "realize",
+            "hint": "Become fully aware of something as a fact.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "recover",
+            "hint": "Return to a normal state of health, mind, or strength.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "reflect",
+            "hint": "Throw back light without absorbing it.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "regular",
+            "hint": "Done or happening at frequent intervals.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "release",
+            "hint": "Allow or enable to escape from confinement.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "replace",
+            "hint": "Take the place of.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "request",
+            "hint": "An act of asking politely or formally for something.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "require",
+            "hint": "Need for a particular purpose.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "reserve",
+            "hint": "Retain for future use.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "resolve",
+            "hint": "Settle or find a solution to a problem.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "respect",
+            "hint": "A feeling of deep admiration for someone or something.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "respond",
+            "hint": "Say something in reply.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "restore",
+            "hint": "Bring back a previous right, practice, custom, or situation.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "results",
+            "hint": "Consequences, effects, or outcomes of something.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "revenue",
+            "hint": "Income, especially when of a company or organization.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "reverse",
+            "hint": "Move backward.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "routine",
+            "hint": "A sequence of actions regularly followed.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "running",
+            "hint": "The action or movement of a runner.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "satisfy",
+            "hint": "Fulfill a need or desire.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "science",
+            "hint": "The systematic study of the structure and behavior of the physical and natural world.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "section",
+            "hint": "Any of the more or less distinct parts into which something is divided.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "serious",
+            "hint": "Demanding or characterized by deep thought or care.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "service",
+            "hint": "The action of helping or doing work for someone.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "session",
+            "hint": "A period devoted to a particular activity.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "seventh",
+            "hint": "Constituting number seven in a sequence.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "several",
+            "hint": "More than two but not many.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "silence",
+            "hint": "Complete absence of sound.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "silicon",
+            "hint": "The chemical element of atomic number 14, used in chips.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "similar",
+            "hint": "Resembling without being identical.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "sixteen",
+            "hint": "The number after fifteen.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "society",
+            "hint": "The aggregate of people living together in a community.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "speaker",
+            "hint": "A person who speaks.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "special",
+            "hint": "Better, greater, or otherwise different from what is usual.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "species",
+            "hint": "A group of living organisms consisting of similar individuals.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "sponsor",
+            "hint": "A person or organization that provides funds for a project or activity.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "station",
+            "hint": "A place on a railway line where trains regularly stop.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "storage",
+            "hint": "The action or method of storing something for future use.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "strange",
+            "hint": "Unusual or surprising in a way that is unsettled or hard to understand.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "stretch",
+            "hint": "Be made or be capable of being made longer or wider without tearing.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "student",
+            "hint": "A person who is studying at a school or college.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "subject",
+            "hint": "A person or thing that is being discussed, described, or dealt with.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "suggest",
+            "hint": "Put forward for consideration.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "support",
+            "hint": "Give assistance to.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "surface",
+            "hint": "The outside part or uppermost layer of something.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "surgery",
+            "hint": "Medical treatment involving an incision.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "survive",
+            "hint": "Continue to live or exist, especially in spite of danger.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "suspect",
+            "hint": "Have an idea or impression of the existence of something without proof.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "teacher",
+            "hint": "A person who teaches, especially in a school.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "theatre",
+            "hint": "A building or outdoor area in which plays and other dramatic performances are given.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "therapy",
+            "hint": "Treatment intended to relieve or heal a disorder.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "thought",
+            "hint": "An idea or opinion produced by thinking.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "through",
+            "hint": "Moving in one side and out of the other side of an opening.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "tonight",
+            "hint": "On the present or coming night.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "traffic",
+            "hint": "Vehicles moving on a public highway.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "trained",
+            "hint": "Having been taught a particular skill or type of behavior.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "tuesday",
+            "hint": "The day of the week after Monday.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "typical",
+            "hint": "Having the distinctive qualities of a particular type of person or thing.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "uniform",
+            "hint": "Not changing in form or character; remaining the same in all cases.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "unusual",
+            "hint": "Not habitually or commonly occurring or done.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "utility",
+            "hint": "The state of being useful, profitable, or beneficial.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "vehicle",
+            "hint": "A thing used for transporting people or goods.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "victory",
+            "hint": "An act of defeating an enemy or opponent in a battle or game.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "village",
+            "hint": "A group of houses and associated buildings in a rural area.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "vintage",
+            "hint": "Relating to or denoting wine of high quality.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "visible",
+            "hint": "Able to be seen.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "warning",
+            "hint": "A statement or event that indicates a possible or impending danger.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "weather",
+            "hint": "The state of the atmosphere at a place and time.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "website",
+            "hint": "A set of related web pages located under a single domain name.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "weekend",
+            "hint": "Saturday and Sunday.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "welcome",
+            "hint": "Greet someone in a polite or friendly way.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "western",
+            "hint": "Living in or originating from the west.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "whether",
+            "hint": "Expressing a doubt or choice between alternatives.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "whisper",
+            "hint": "Speak very softly using one's breath rather than one's throat.",
+            "difficulty": "Medium"
+        },
+        {
+            "word": "willing",
+            "hint": "Ready, eager, or prepared to do something.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "winning",
+            "hint": "Gaining, resulting in, or relating to a victory.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "without",
+            "hint": "In the absence of.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "witness",
+            "hint": "A person who sees an event, typically a crime or accident, take place.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "working",
+            "hint": "Having paid employment.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "writing",
+            "hint": "The activity or skill of marking coherent words on paper.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "xylitol",
+            "hint": "A sweet-tasting crystalline alcohol derived from xylose.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "yearned",
+            "hint": "Had an intense feeling of longing for something.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "younger",
+            "hint": "Having lived or existed for a shorter time.",
+            "difficulty": "Easy"
+        },
+        {
+            "word": "zealous",
+            "hint": "Having or showing great energy or enthusiasm.",
+            "difficulty": "Hard"
+        },
+        {
+            "word": "zigzags",
+            "hint": "Lines or courses having abrupt alternate right and left turns.",
+            "difficulty": "Hard"
+        }
+    ]
+}
