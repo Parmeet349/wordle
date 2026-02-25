@@ -6,6 +6,7 @@ import Board from "@/components/Board"
 import Keyboard from "@/components/Keyboard"
 import { evaluateGuess, LetterStatus } from "@/lib/wordLogic"
 import dictionary from "@/lib/dictionary.json"
+import validGuesses from "@/lib/validGuesses.json"
 import confetti from "canvas-confetti"
 import Image from "next/image"
 
@@ -61,7 +62,13 @@ export default function Home() {
       const validWords =
         dictionary[wordLength.toString() as keyof typeof dictionary] as WordEntry[]
 
-      if (!validWords.some(w => w.word === currentGuess)) {
+      const allValidGuesses = validGuesses[wordLength.toString() as keyof typeof validGuesses] as string[]
+
+      const isValidGuess =
+        validWords.some(w => w.word === currentGuess) ||
+        allValidGuesses.includes(currentGuess)
+
+      if (!isValidGuess) {
         setMessage("Word not in dictionary")
         setTimeout(() => setMessage(""), 1500)
         return
